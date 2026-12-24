@@ -1,4 +1,4 @@
-# BMW Shop
+# WEB Shopping
 
 ## Run locally
 
